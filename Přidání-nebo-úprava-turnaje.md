@@ -1,3 +1,3 @@
 
-Turnaj lze přidat editací souboru `index.md` a poté požádat o `Pull request` nebo nahlásit problém `Issue` 
+Turnaj lze přidat editací souboru `index.md` a poté požádat o `pull request` nebo nahlásit problém `issue`. 
 
